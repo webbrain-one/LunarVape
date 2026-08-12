@@ -1,3 +1,5 @@
+
+
 <h1 align="center" style="color: #eed202;">PLEASE READ: Discontinued due to reconsideration of motives.</h1>
 <p align="center">
   <picture>
@@ -27,7 +29,7 @@
 loadstring(game:HttpGet("https://raw.githubusercontent.com/AtTheZenith/LunarVape/main/Loader.lua", true))()
 ```
 
-1. Wait until a notification appears indicating Lunar Vape has loaded.
+3. Wait until a notification appears indicating Lunar Vape has loaded.
 (The game may freeze due to a bad executor, wait 1-2 minutes as the script downloads all of the data and icons.)
 
 ## Possible Issues
